@@ -1,0 +1,55 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug RayTracerd",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "RayTracerd.exe",
+            "args": [
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\build\\MSVC\\bin",
+            "environment": [],
+            "externalConsole": false
+        },
+        {
+            "name": "Debug Benchmark RayTracerd",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "RayTracerd.exe",
+            "args": [
+                "--benchmark"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\build\\MSVC\\bin",
+            "environment": [],
+            "externalConsole": false
+        },
+        {
+            "name": "Release RayTracer",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "RayTracer.exe",
+            "args": [
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\build\\MSVC\\bin",
+            "environment": [],
+            "externalConsole": false
+        },
+        {
+            "name": "Release Benchmark RayTracer",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "RayTracer.exe",
+            "args": [
+                "--benchmark"
+            ],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}\\build\\MSVC\\bin",
+            "environment": [],
+            "externalConsole": false
+        }
+    ]
+}

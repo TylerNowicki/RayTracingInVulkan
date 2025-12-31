@@ -318,9 +318,10 @@ void RayTracer::CheckAndUpdateBenchmarkState(double prevTime)
 	// If in benchmark mode, bail out from the scene if we've reached the time or sample limit.
 	{
 		const bool timeLimitReached = periodTotalFrames_ != 0 && Window().GetTime() - sceneInitialTime_ > userSettings_.BenchmarkMaxTime;
+		const bool frameLimitReached = periodTotalFrames_ > userSettings_.BenchmarkMaxFrames && userSettings_.BenchmarkMaxFrames != 0;
 		const bool sampleLimitReached = numberOfSamples_ == 0;
 
-		if (timeLimitReached || sampleLimitReached)
+		if (timeLimitReached || sampleLimitReached || frameLimitReached)
 		{
 			if (!userSettings_.BenchmarkNextScenes || static_cast<size_t>(userSettings_.SceneIndex) == SceneList::AllScenes.size() - 1)
 			{

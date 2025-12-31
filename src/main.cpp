@@ -96,6 +96,7 @@ namespace
 		userSettings.Benchmark = options.Benchmark;
 		userSettings.BenchmarkNextScenes = options.BenchmarkNextScenes;
 		userSettings.BenchmarkMaxTime = options.BenchmarkMaxTime;
+		userSettings.BenchmarkMaxFrames = options.BenchmarkMaxFrames;
 		
 		userSettings.SceneIndex = options.SceneIndex;
 

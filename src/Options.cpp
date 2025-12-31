@@ -12,8 +12,9 @@ Options::Options(const int argc, const char* argv[])
 	
 	options_description benchmark("Benchmark options", lineLength);
 	benchmark.add_options()
-		("next-scenes", bool_switch(&BenchmarkNextScenes)->default_value(false), "Load the next scene once the sample or time limit is reached.")
+		("next-scenes", bool_switch(&BenchmarkNextScenes)->default_value(false), "Load the next scene once the sample, time or frame limit is reached.")
 		("max-time", value<uint32_t>(&BenchmarkMaxTime)->default_value(60), "The benchmark time limit per scene (in seconds).")
+		("max-frames", value<uint32_t>(&BenchmarkMaxFrames)->default_value(0), "The benchmark number of frames per scene.")
 		;
 
 	options_description renderer("Renderer options", lineLength);
